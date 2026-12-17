@@ -1,69 +1,115 @@
-import Image from "next/image";
+import Link from "next/link";
+import { GazetteShell } from "@/components/GazetteShell";
+import { formatEditionDate, getEdition } from "@/lib/edition";
 
-export default function Home() {
+export default async function TechNewsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ date?: string }>;
+}) {
+  const { date } = await searchParams;
+  const { edition, availableDates } = getEdition(date);
+  const formattedDate = formatEditionDate(edition.date);
+
+  const leadStory = edition.techNews.find((s) => s.isLead) ?? edition.techNews[0];
+  const otherStories = edition.techNews.filter((s) => s.id !== leadStory?.id);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <GazetteShell
+      edition={edition}
+      formattedDate={formattedDate}
+      availableDates={availableDates}
+      activePage="news"
+      basePath="/"
+    >
+      <section className="weather" aria-label="The morning at a glance">
+        <p className="weather-line">{edition.weatherLine}</p>
+      </section>
+
+      {leadStory && (
+        <div className="front">
+          <article className={`story lead impact-${leadStory.impact}`} id={leadStory.id}>
+            <p className="slug">
+              <span className="impact">{leadStory.category}</span>
+              <span className="when">{leadStory.source}</span>
+            </p>
+            <h2>
+              <a href={leadStory.url} target="_blank" rel="noreferrer">
+                {leadStory.title}
+              </a>
+            </h2>
+            <p className="deck">{leadStory.deck}</p>
+            <div className="body">
+              <p>{leadStory.summary}</p>
+            </div>
+            <p className="next">
+              <span>What to do next</span>
+              {leadStory.takeaway}
+            </p>
+          </article>
+
+          <aside className="minute" aria-labelledby="minute-h">
+            <h2 id="minute-h">In one minute</h2>
+            <ol>
+              {edition.techNews.map((item) => (
+                <li key={item.id}>
+                  <a href={`#${item.id}`}>{item.title}</a>
+                </li>
+              ))}
+            </ol>
+          </aside>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      )}
+
+      {otherStories.length > 0 && (
+        <section className="band" aria-label="More tech stories">
+          <div className="stories">
+            {otherStories.map((story) => (
+              <article
+                className={`story impact-${story.impact}`}
+                id={story.id}
+                key={story.id}
+              >
+                <p className="slug">
+                  <span className="impact">{story.category}</span>
+                  <span className="when">{story.source}</span>
+                </p>
+                <h3>
+                  <a href={story.url} target="_blank" rel="noreferrer">
+                    {story.title}
+                  </a>
+                </h3>
+                <p className="deck">{story.deck}</p>
+                <div className="body">
+                  <p>{story.summary}</p>
+                </div>
+                <p className="next">
+                  <span>Takeaway</span>
+                  {story.takeaway}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {edition.numbers.length > 0 && (
+        <section className="band" aria-labelledby="numbers-h">
+          <h2 id="numbers-h">The morning in numbers</h2>
+          <div className="numbers">
+            {edition.numbers.map((stat, idx) => (
+              <div className="figure" key={idx}>
+                <b>{stat.value}</b>
+                <span>{stat.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <Link className="turn" href={`/voice-ai?date=${edition.date}`}>
+        Turn to page 2: Voice AI across India &amp; the World →
+      </Link>
+    </GazetteShell>
   );
 }

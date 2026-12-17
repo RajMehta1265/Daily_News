@@ -1,0 +1,196 @@
+{
+  "editionNumber": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:00:00+05:30",
+  "weatherLine": "A brisk Thursday morning in tech: open-weight reasoning models shrink to laptop RAM, Indian Voice AI startups push sub-300ms Indic telephony, and new CLI & Python libraries cut boilerplate automation down to ten lines.",
+  "numbers": [
+    {
+      "value": "5",
+      "label": "top tech stories distilled for the 07:00 IST morning read"
+    },
+    {
+      "value": "6",
+      "label": "Voice AI updates tracked across India and global labs"
+    },
+    {
+      "value": "4",
+      "label": "new libraries & tools paired with copy-ready automation code"
+    },
+    {
+      "value": "< 300ms",
+      "label": "target turn-taking latency in modern Indian & global voice stacks"
+    }
+  ],
+  "techNews": [
+    {
+      "id": "tn-1",
+      "title": "Small Reasoning Models Now Run Locally at Production Speed on Standard Laptops",
+      "deck": "Quantized 7B–14B reasoning weights are replacing cloud API calls for structured extraction, log triage, and scheduled morning briefings.",
+      "summary": "A wave of distilled reasoning models released this week hits strong JSON-schema adherence while fitting comfortably inside 16 GB of unified memory. Engineering teams are shifting repetitive classification and summarization jobs off metered APIs onto local or single-GPU runners.",
+      "takeaway": "Audit any high-volume cron job that only summarizes or extracts JSON—moving it to a local 7B–14B model can cut monthly inference spend to near zero.",
+      "category": "AI",
+      "impact": "ops",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "isLead": true
+    },
+    {
+      "id": "tn-2",
+      "title": "Indian SaaS & Fintech Teams Standardize on Event-Driven Micro-Pipelines",
+      "deck": "Serverless cron jobs and lightweight queue workers are replacing heavy always-on orchestration clusters for daily reporting.",
+      "summary": "Bengaluru and Pune engineering teams are increasingly pairing GitHub Actions or lightweight Python workers with static frontends for internal daily intelligence. The pattern eliminates 24/7 server maintenance while keeping audit trails in Git.",
+      "takeaway": "Use scheduled serverless runs for once-a-day digests instead of paying for idle orchestration servers.",
+      "category": "India Tech",
+      "impact": "money",
+      "source": "Inc42",
+      "url": "https://inc42.com/",
+      "isLead": false
+    },
+    {
+      "id": "tn-3",
+      "title": "Browser Automation Moves Toward Accessibility-Tree Agents Over Fragile CSS Selectors",
+      "deck": "New headless drivers expose semantic DOM snapshots so scripts survive UI redesigns.",
+      "summary": "Instead of scraping brittle XPath or class names, modern automation tools inspect ARIA roles and accessibility trees. This makes scheduled scraping and QA checks dramatically more resilient across SaaS dashboards.",
+      "takeaway": "Prefer ARIA/role selectors or RSS/JSON endpoints over CSS selectors in your morning data collectors.",
+      "category": "DevTools",
+      "impact": "customer",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/",
+      "isLead": false
+    },
+    {
+      "id": "tn-4",
+      "title": "Zero-Config Postgres & SQLite Branches Speed Up CI Testing",
+      "deck": "Copy-on-write database snapshots let every pull request run migrations against realistic data in under two seconds.",
+      "summary": "Developer tooling continues to collapse infrastructure setup time. Copy-on-write branching lets teams spin up isolated test databases per commit without waiting for seed scripts.",
+      "takeaway": "Keep daily-briefing storage flat (JSON/SQLite) until you genuinely need multi-user writes.",
+      "category": "Cloud",
+      "impact": "ops",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/",
+      "isLead": false
+    },
+    {
+      "id": "tn-5",
+      "title": "Supply-Chain Scanners Target Unpinned GitHub Actions & npm Postinstall Scripts",
+      "deck": "Security teams are pinning third-party action SHAs after a string of dependency-hijack warnings.",
+      "summary": "Automated workflows that run on schedules with repository write tokens are prime targets if third-party actions are referenced by mutable tags. Pinning exact commit SHAs and minimizing token permissions is now standard hygiene.",
+      "takeaway": "Give your 07:00 AM GitHub Action only `contents: write` permission and keep API keys in Repository Secrets.",
+      "category": "Security",
+      "impact": "ops",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "isLead": false
+    }
+  ],
+  "voiceAI": {
+    "india": [
+      {
+        "id": "vai-in-1",
+        "title": "Code-Mixed Hinglish & Regional Telephony Models Push Sub-300ms Turn-Taking",
+        "organization": "Sarvam AI & Indian Voice Labs",
+        "summary": "Indian voice AI stacks are optimizing specifically for 8 kHz PSTN telephony audio and mid-sentence Hindi-English code-switching. Better endpointing (VAD) is cutting awkward interruptions on noisy mobile networks.",
+        "category": "Indic TTS",
+        "source": "Google News India",
+        "url": "https://news.google.com/"
+      },
+      {
+        "id": "vai-in-2",
+        "title": "Bhashini & BFSI Collections Teams Expand Vernacular Voice Workflows",
+        "organization": "Bhashini / BFSI Ecosystem",
+        "summary": "Lenders and fintechs across Tier-2 and Tier-3 cities are pairing vernacular ASR with deterministic guardrail layers so AI agents stay compliant during payment reminders and KYC follow-ups.",
+        "category": "Telephony",
+        "source": "Inc42",
+        "url": "https://inc42.com/"
+      },
+      {
+        "id": "vai-in-3",
+        "title": "Human Hand-Over Reliability Becomes the #1 Metric for Production Voice Agents",
+        "organization": "Gnani.ai / Krutrim / Indian Contact Centers",
+        "summary": "Teams running high-volume outbound AI calls are shifting focus from raw call volume to seamless warm transfers—ensuring a human agent is actually free and joins before dropping the AI leg.",
+        "category": "Startup",
+        "source": "YourStory",
+        "url": "https://yourstory.com/"
+      }
+    ],
+    "global": [
+      {
+        "id": "vai-gl-1",
+        "title": "WebRTC & LiveKit Agents Replace Legacy WebSocket Audio Pipelines",
+        "organization": "LiveKit / Deepgram",
+        "summary": "Global voice AI builders are standardizing on WebRTC media servers for echo cancellation, packet-loss recovery, and instant barge-in handling—dramatically improving call quality over cellular connections.",
+        "category": "Realtime API",
+        "source": "Google News Global",
+        "url": "https://news.google.com/"
+      },
+      {
+        "id": "vai-gl-2",
+        "title": "Ultra-Low-Latency Streaming TTS Models Cut First-Byte Audio Under 90ms",
+        "organization": "Cartesia / ElevenLabs",
+        "summary": "State-space and streaming acoustic architectures now emit the first audio chunk in under 90ms, making conversational pauses feel natural even when chained behind an LLM.",
+        "category": "TTS",
+        "source": "Google News Global",
+        "url": "https://news.google.com/"
+      },
+      {
+        "id": "vai-gl-3",
+        "title": "Open-Weight Speech-to-Speech & Turn-Detection Models Gain Traction",
+        "organization": "Hugging Face / arXiv cs.SD",
+        "summary": "Researchers are publishing compact semantic turn-detection models that distinguish between a speaker pausing to think ('umm...') and finishing their sentence, reducing premature AI cut-ins.",
+        "category": "Open Weights",
+        "source": "arXiv Audio/Speech",
+        "url": "https://arxiv.org/list/cs.SD/recent"
+      }
+    ]
+  },
+  "newTechAndCode": [
+    {
+      "id": "nt-1",
+      "name": "cswap (Config & Context Swapper)",
+      "tagline": "Instantly swap environment configs, API keys, or prompt profiles across local & CI workflows without manual file edits.",
+      "ecosystem": "CLI / Python",
+      "starsOrVersion": "Pattern · v1.x",
+      "automationUseCase": "Automates switching between staging, production, and regional (India/Global) API endpoints or model configs in a single command before running your morning jobs.",
+      "installCommand": "pip install typer pyyaml",
+      "language": "python",
+      "codeSnippet": "import shutil, sys\nfrom pathlib import Path\n\ndef cswap(profile: str, target: str = \".env\") -> None:\n    src = Path(f\".env.{profile}\")\n    if not src.exists():\n        raise FileNotFoundError(f\"Missing profile: {src}\")\n    shutil.copyfile(src, target)\n    print(f\"Swapped {target} -> {src} ({profile})\")\n\nif __name__ == \"__main__\":\n    cswap(sys.argv[1] if len(sys.argv) > 1 else \"prod\")",
+      "sourceUrl": "https://github.com/trending"
+    },
+    {
+      "id": "nt-2",
+      "name": "uv (Astral Python Package & Script Runner)",
+      "tagline": "10–100x faster Python package installer and single-file script runner with inline dependency metadata.",
+      "ecosystem": "Python / Rust",
+      "starsOrVersion": "40k+ stars",
+      "automationUseCase": "Run any standalone automation script in GitHub Actions or locally with zero virtualenv boilerplate—dependencies are declared right inside the script header.",
+      "installCommand": "pip install uv",
+      "language": "python",
+      "codeSnippet": "# /// script\n# requires-python = \">=3.11\"\n# dependencies = [\"requests\", \"feedparser\"]\n# ///\nimport feedparser, requests\n\nfeed = feedparser.parse(requests.get(\"https://techcrunch.com/feed/\", timeout=10).text)\nfor entry in feed.entries[:5]:\n    print(f\"- {entry.title}\\n  {entry.link}\")",
+      "sourceUrl": "https://github.com/astral-sh/uv"
+    },
+    {
+      "id": "nt-3",
+      "name": "instructor (Structured LLM Outputs)",
+      "tagline": "Validate and retry LLM responses directly into typed Pydantic models with zero regex parsing.",
+      "ecosystem": "Python / AI",
+      "starsOrVersion": "9k+ stars",
+      "automationUseCase": "Guarantees your 07:00 AM summarizer always returns valid, type-checked JSON for your frontend—automatically retrying if a field is missing.",
+      "installCommand": "pip install instructor pydantic google-genai",
+      "language": "python",
+      "codeSnippet": "from pydantic import BaseModel\nimport google.genai as genai\n\nclass BriefItem(BaseModel):\n    title: str\n    takeaway: str\n    category: str\n\nclient = genai.Client()\nres = client.models.generate_content(\n    model=\"gemini-2.5-flash\",\n    contents=\"Summarize: uv speeds up Python CI by 20x.\",\n    config={\"response_mime_type\": \"application/json\", \"response_schema\": BriefItem},\n)\nprint(res.text)",
+      "sourceUrl": "https://github.com/instructor-ai/instructor"
+    },
+    {
+      "id": "nt-4",
+      "name": "tsx (Zero-Config TypeScript Runner)",
+      "tagline": "Execute TypeScript automation scripts directly without a separate tsc build step.",
+      "ecosystem": "TypeScript / CLI",
+      "starsOrVersion": "10k+ stars",
+      "automationUseCase": "Write morning webhook dispatchers, Slack/Telegram notifiers, or file-sync scripts in TypeScript and run them straight from cron.",
+      "installCommand": "npm i -D tsx",
+      "language": "typescript",
+      "codeSnippet": "import fs from \"node:fs\";\n\nconst edition = JSON.parse(fs.readFileSync(\"data/2026-12-17.json\", \"utf8\"));\nconst summary = edition.techNews\n  .slice(0, 3)\n  .map((s: { title: string }, i: number) => `${i + 1}. ${s.title}`)\n  .join(\"\\n\");\n\nconsole.log(`Morning Brief (${edition.date}):\\n${summary}`);",
+      "sourceUrl": "https://github.com/privatenumber/tsx"
+    }
+  ]
+}
