@@ -13,6 +13,7 @@ export interface TechStory {
   summary: string;
   takeaway: string;
   category: string;
+  ignosisFit?: string;
   impact: "ops" | "money" | "customer" | "noise";
   source: string;
   url: string;
@@ -25,6 +26,7 @@ export interface VoiceAIItem {
   organization: string;
   summary: string;
   category: string;
+  ignosisFit?: string;
   source: string;
   url: string;
 }
@@ -35,6 +37,8 @@ export interface NewTechItem {
   tagline: string;
   ecosystem: string;
   starsOrVersion: string;
+  verdict?: string;
+  ignosisFit?: string;
   automationUseCase: string;
   installCommand: string;
   language: string;

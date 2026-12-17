@@ -31,6 +31,7 @@ export default async function TechNewsPage({
           <article className={`story lead impact-${leadStory.impact}`} id={leadStory.id}>
             <p className="slug">
               <span className="impact">{leadStory.category}</span>
+              {leadStory.ignosisFit && <span className="fit-pill">{leadStory.ignosisFit}</span>}
               <span className="when">{leadStory.source}</span>
             </p>
             <h2>
@@ -72,6 +73,7 @@ export default async function TechNewsPage({
               >
                 <p className="slug">
                   <span className="impact">{story.category}</span>
+                  {story.ignosisFit && <span className="fit-pill">{story.ignosisFit}</span>}
                   <span className="when">{story.source}</span>
                 </p>
                 <h3>

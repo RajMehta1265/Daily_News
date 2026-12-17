@@ -130,8 +130,12 @@ def collect_raw_signals() -> dict[str, list[dict[str, str]]]:
         + fetch_rss_items("https://inc42.com/feed/", "Inc42", limit=6)
     )
 
-    india_q = quote_plus('"Voice AI" OR "Sarvam AI" OR "Bhashini" OR "Krutrim" OR "Gnani" India')
-    global_q = quote_plus('"Voice AI" OR "ElevenLabs" OR "Deepgram" OR "LiveKit" OR "Cartesia" OR "Realtime Voice"')
+    india_q = quote_plus(
+        '"Voice AI" OR "Sarvam AI" OR "Bhashini" OR "Krutrim" OR "Gnani" OR "Bolna" OR "Indic TTS" India'
+    )
+    global_q = quote_plus(
+        '"Voice AI" OR "ElevenLabs" OR "Deepgram" OR "LiveKit" OR "Cartesia" OR "WebRTC" OR "VAD" OR "endpointing"'
+    )
 
     voice_india = fetch_rss_items(
         f"https://news.google.com/rss/search?q={india_q}&hl=en-IN&gl=IN&ceid=IN:en",
@@ -188,6 +192,7 @@ Return valid JSON matching this exact schema:
       "summary": "2-3 concise sentences explaining what happened.",
       "takeaway": "1 actionable sentence: What to do next / Why it matters.",
       "category": "AI | Cloud | India Tech | Hardware | Security | DevTools",
+      "ignosisFit": "Agent Builder | Agent Library | Telephony / PSTN | Collections Ops | Compliance",
       "impact": "ops | money | customer | noise",
       "source": "Source name",
       "url": "https://...",
@@ -202,6 +207,7 @@ Return valid JSON matching this exact schema:
         "organization": "Company / Initiative (e.g. Sarvam AI, Bhashini, Krutrim, Gnani.ai)",
         "summary": "2-3 concise sentences on what is happening in Indian Voice AI.",
         "category": "Indic TTS | ASR | Telephony | Startup | Policy",
+        "ignosisFit": "Agent Library | Agent Builder | Telephony / PSTN | Compliance",
         "source": "Source name",
         "url": "https://..."
       }}
@@ -213,6 +219,7 @@ Return valid JSON matching this exact schema:
         "organization": "Company / Project (e.g. ElevenLabs, Deepgram, LiveKit, Cartesia, OpenAI)",
         "summary": "2-3 concise sentences on global Voice AI progress.",
         "category": "Realtime API | TTS | STT | Open Weights | Agents",
+        "ignosisFit": "Agent Library | Agent Builder | Telephony / PSTN",
         "source": "Source name",
         "url": "https://..."
       }}
@@ -225,6 +232,8 @@ Return valid JSON matching this exact schema:
       "tagline": "1-line description of what it does",
       "ecosystem": "Python | TypeScript | CLI | Rust | AI",
       "starsOrVersion": "e.g. 1.2k stars or v0.4.0",
+      "verdict": "Adopt | Benchmark | Watch",
+      "ignosisFit": "Agent Builder | Agent Library | Collections Ops | Dev Automation",
       "automationUseCase": "1-2 sentences explaining how a developer can use this to automate a repetitive task.",
       "installCommand": "pip install ... or npm i ...",
       "language": "python | typescript | bash",
@@ -272,6 +281,7 @@ def build_fallback_edition(
                 "summary": item["summary"] or item["title"],
                 "takeaway": f"Read the full dispatch from {item['source']} for implementation details.",
                 "category": "India Tech" if item["source"] == "Inc42" else "Tech",
+                "ignosisFit": "Collections Ops" if idx % 2 == 0 else "Agent Builder",
                 "impact": "ops" if idx % 2 == 0 else "money",
                 "source": item["source"],
                 "url": item["link"],
@@ -287,6 +297,7 @@ def build_fallback_edition(
                 "organization": item["source"],
                 "summary": item["summary"] or item["title"],
                 "category": "Voice AI",
+                "ignosisFit": "Telephony / PSTN" if prefix == "vai-in" else "Agent Library",
                 "source": item["source"],
                 "url": item["link"],
             }
@@ -322,6 +333,8 @@ def build_fallback_edition(
                 "tagline": (item["summary"] or repo_name)[:160],
                 "ecosystem": "GitHub" if is_gh else "Show HN",
                 "starsOrVersion": item["source"],
+                "verdict": "Benchmark",
+                "ignosisFit": "Agent Builder",
                 "automationUseCase": f"Evaluate {repo_name} for automating daily developer or research workflows.",
                 "installCommand": install_cmd,
                 "language": lang,
@@ -385,7 +398,28 @@ def generate_edition() -> Path:
 
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"[ok] Wrote {out_path}")
+    post_to_slack(payload)
     return out_path
+
+
+def post_to_slack(payload: dict[str, Any]) -> None:
+    """Optionally post the 'In one minute' digest to Slack if SLACK_WEBHOOK_URL is set."""
+    webhook = os.environ.get("SLACK_WEBHOOK_URL", "").strip()
+    if not webhook:
+        return
+    bullets = "\n".join(
+        f"• *{s.get('ignosisFit', s.get('category', 'Tech'))}*: <{s['url']}|{s['title']}>"
+        for s in payload.get("techNews", [])[:5]
+    )
+    site_url = os.environ.get("GAZETTE_URL", "").strip()
+    footer = f"\n<{site_url}|Open full 3-page Gazette →>" if site_url else ""
+    text = f"*The Morning Tech Gazette — {payload['date']} (07:00 IST)*\n{payload['weatherLine']}\n\n{bullets}{footer}"
+    try:
+        resp = requests.post(webhook, json={"text": text}, timeout=REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        print("[ok] Posted morning digest to Slack.")
+    except Exception as exc:
+        print(f"[warn] Slack webhook post failed: {exc}", file=sys.stderr)
 
 
 if __name__ == "__main__":

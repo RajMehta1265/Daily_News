@@ -273,6 +273,15 @@ header.mast {
   font-weight: 500;
 }
 
+.fit-pill {
+  color: var(--crail);
+  border: 1px solid var(--clay);
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
 .story h2,
 .story h3 {
   font-family: var(--font-serif), Georgia, serif;

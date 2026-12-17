@@ -36,7 +36,9 @@ export default async function NewTechPage({
               <span className="impact" style={{ color: "var(--crail)" }}>
                 {tool.ecosystem}
               </span>
-              <span className="when">{tool.starsOrVersion}</span>
+              {tool.verdict && <span className="fit-pill">{tool.verdict}</span>}
+              {tool.ignosisFit && <span className="when">{tool.ignosisFit}</span>}
+              <span className="when">· {tool.starsOrVersion}</span>
             </p>
             <h3>
               <a href={tool.sourceUrl} target="_blank" rel="noreferrer">

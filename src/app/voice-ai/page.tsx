@@ -36,6 +36,7 @@ export default async function VoiceAIPage({
             <article className="change" key={item.id}>
               <p className="slug">
                 <span className="area">{item.category}</span>
+                {item.ignosisFit && <span className="fit-pill">{item.ignosisFit}</span>}
                 <span className="for">· {item.organization}</span>
               </p>
               <h3>
@@ -58,6 +59,7 @@ export default async function VoiceAIPage({
             <article className="change" key={item.id}>
               <p className="slug">
                 <span className="area">{item.category}</span>
+                {item.ignosisFit && <span className="fit-pill">{item.ignosisFit}</span>}
                 <span className="for">· {item.organization}</span>
               </p>
               <h3>
