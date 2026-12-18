@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -28,6 +29,12 @@ REQUEST_TIMEOUT = 12
 USER_AGENT = "MorningTechGazette/1.0 (+https://github.com)"
 
 
+def clean_html(raw_html: str) -> str:
+    """Strip HTML tags and collapse whitespace from RSS summaries."""
+    text = re.sub(r"<[^>]+>", " ", raw_html or "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def fetch_rss_items(url: str, source_name: str, limit: int = 8) -> list[dict[str, str]]:
     """Fetch and normalize entries from an RSS/Atom feed."""
     try:
@@ -44,7 +51,7 @@ def fetch_rss_items(url: str, source_name: str, limit: int = 8) -> list[dict[str
                 {
                     "title": getattr(entry, "title", "").strip(),
                     "link": getattr(entry, "link", "").strip(),
-                    "summary": getattr(entry, "summary", "")[:400].strip(),
+                    "summary": clean_html(getattr(entry, "summary", ""))[:360],
                     "source": source_name,
                     "published": getattr(entry, "published", ""),
                 }
@@ -142,6 +149,19 @@ def collect_raw_signals() -> dict[str, list[dict[str, str]]]:
         "Google News India",
         limit=10,
     )
+    if not voice_india:
+        # Fallback if Google News rate-limits (HTTP 429): pull AI/Voice stories from Indian tech feeds
+        indian_feeds = (
+            fetch_rss_items("https://inc42.com/feed/", "Inc42", limit=10)
+            + fetch_rss_items("https://entrackr.com/feed/", "Entrackr", limit=10)
+        )
+        ai_keywords = ("ai", "voice", "speech", "llm", "sarvam", "bhashini", "fintech", "agent")
+        matched = [
+            item
+            for item in indian_feeds
+            if any(k in (item["title"] + " " + item["summary"]).lower() for k in ai_keywords)
+        ]
+        voice_india = (matched or indian_feeds)[:4]
     voice_global = (
         fetch_rss_items(
             f"https://news.google.com/rss/search?q={global_q}&hl=en-US&gl=US&ceid=US:en",
