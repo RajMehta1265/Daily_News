@@ -1,7 +1,7 @@
 {
   "editionNumber": 3,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T08:32:17.436065+05:30",
+  "generatedAt": "2026-12-18T12:27:01.612548+05:30",
   "weatherLine": "Morning edition #3 assembled directly from live RSS feeds and GitHub Trending (6 tech stories, 8 Voice AI updates, and 4 new tools).",
   "numbers": [
     {
@@ -24,61 +24,61 @@
   "techNews": [
     {
       "id": "tn-1",
-      "title": "Mistral 5 Nano and Flash",
+      "title": "The Hacker News community in your city",
       "deck": "Reported by Hacker News.",
-      "summary": "HN score: 1034, comments: 283",
+      "summary": "HN score: 146, comments: 35",
       "takeaway": "Read the full dispatch from Hacker News for implementation details.",
       "category": "Tech",
       "ignosisFit": "Collections Ops",
       "impact": "ops",
       "source": "Hacker News",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "url": "https://meet.hn",
       "isLead": true
     },
     {
       "id": "tn-2",
-      "title": "Bill C-22's passage is a generational mistake",
+      "title": "Mistral 5 Nano and Flash",
       "deck": "Reported by Hacker News.",
-      "summary": "HN score: 1309, comments: 362",
+      "summary": "HN score: 1214, comments: 323",
       "takeaway": "Read the full dispatch from Hacker News for implementation details.",
       "category": "Tech",
       "ignosisFit": "Agent Builder",
       "impact": "money",
+      "source": "Hacker News",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "isLead": false
+    },
+    {
+      "id": "tn-3",
+      "title": "Bill C-22's passage is a generational mistake",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 1425, comments: 395",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Collections Ops",
+      "impact": "ops",
       "source": "Hacker News",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "isLead": false
     },
     {
-      "id": "tn-3",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "deck": "Reported by Hacker News.",
-      "summary": "HN score: 291, comments: 73",
-      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
-      "category": "Tech",
-      "ignosisFit": "Collections Ops",
-      "impact": "ops",
-      "source": "Hacker News",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "isLead": false
-    },
-    {
       "id": "tn-4",
-      "title": "Mathocalypse Tracker",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "deck": "Reported by Hacker News.",
-      "summary": "HN score: 69, comments: 44",
+      "summary": "HN score: 36, comments: 12",
       "takeaway": "Read the full dispatch from Hacker News for implementation details.",
       "category": "Tech",
       "ignosisFit": "Agent Builder",
       "impact": "money",
       "source": "Hacker News",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "url": "https://github.com/web-casa/divemakeup",
       "isLead": false
     },
     {
       "id": "tn-5",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "deck": "Reported by Hacker News.",
-      "summary": "HN score: 64, comments: 29",
+      "summary": "HN score: 222, comments: 94",
       "takeaway": "Read the full dispatch from Hacker News for implementation details.",
       "category": "Tech",
       "ignosisFit": "Collections Ops",
@@ -91,7 +91,7 @@
       "id": "tn-6",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "deck": "Reported by Hacker News.",
-      "summary": "HN score: 832, comments: 486",
+      "summary": "HN score: 897, comments: 517",
       "takeaway": "Read the full dispatch from Hacker News for implementation details.",
       "category": "Tech",
       "ignosisFit": "Agent Builder",
@@ -105,43 +105,43 @@
     "india": [
       {
         "id": "vai-in-1",
-        "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
-        "organization": "Inc42",
-        "summary": "Apple has partnered with device management platform Servify to expand its repair and service options in India. As part of&#8230;",
+        "title": "BHASHINI highlights India’s language AI infrastructure at Korea-India AI Dialogue 2026 - tele.net",
+        "organization": "Google News India",
+        "summary": "BHASHINI highlights India’s language AI infrastructure at Korea-India AI Dialogue 2026 &nbsp;&nbsp; tele.net",
         "category": "Voice AI",
         "ignosisFit": "Telephony / PSTN",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/"
+        "source": "Google News India",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTmR5c0ItcFN4X3VlTkdQT3BjZWpueVMzd3FNVk1GajNsUVRNaC1CbkJXUnFqUlNkZFNmUWRnRkNhOXJkZUUyZTg1NnpQbWxGeXh1SzRnZW1zeWlaak5lTS00WVlqT2NUcG1WU05oY0lxNzdSUDFFNXgwMTAtdnF6MWQ2YVRqemVIYWttZjJiR3JGX2xZamNPMmctemJjcFFMaV9LWXdLc0dXSEx0Vk92WEZfaU4tbHZhdGs5WmtFOWVvYUNHdk5B?oc=5"
       },
       {
         "id": "vai-in-2",
-        "title": "Music Labels Challenge OpenAI’s Use Of Copyrighted Material For Training",
-        "organization": "Inc42",
-        "summary": "Multiple Indian music labels, including T Series, Warner Music India, Universal Music India and Sony Music Entertainment India, have reportedly&#8230;",
+        "title": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026 - ET Enterprise AI",
+        "organization": "Google News India",
+        "summary": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026 &nbsp;&nbsp; ET Enterprise AI",
         "category": "Voice AI",
         "ignosisFit": "Telephony / PSTN",
-        "source": "Inc42",
-        "url": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/"
+        "source": "Google News India",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWcwMUJua1VUMTludWdjU3N0NEtkS19XOERrWThlNU10TUNfc3FLejkta3BPR3EyMjhieFdWQlh4UXRTOUd3dTVXUzlJODl6LUdjWERwMFNnREJGRlNKNHVJNUxLeVZtRThPQV9FM2VwRFJfT3JSMV8xM3RLaGhrLWpqWlF1LVoxd1I0Z25YdmoyVThuYmZwUWxvVDlQRXBzOGFrMzJNMDBsVGt2Y0RhbDloUmhNVEFLdVNvT0R3OVRPeUJCTEVmaWhycUxISEtDRzNZaFItWm5BRE5XRTBXbXoxVW01VDV0NFdVVmJDdDd4d9IB9wFBVV95cUxNTy1UTE41clN2TmFZamozWDRURzZIREVKYTRwWDB1OUZkR211RjJVRzFsRjFaRTduNk01eF9SSXRuQmZHQUxBYmxyOV95ak1xRXNNN3ZwdmluYk5XcHhpbHdnRDQydEdtTVY0TmdMY2NseHVEZkJBS0ozVkk4TGNTcTg2MGxPTFcxanlNSExGQThCRWNKa0toZnJ6ZlZ2QmViMDBrSlM5VlQ1bmZ0NmZWRlBJYkhjZDBBa0t0SVhiLS1RcjJKZVNWMlVvYmdoT2t5bERaZGJIY2paOEdqWXdTazBlWGk5TEJ2Sm1HZGFjX09hWVhtTDdF?oc=5"
       },
       {
         "id": "vai-in-3",
-        "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
-        "organization": "Inc42",
-        "summary": "India’s investment tech platforms spent the last decade onboarding crores of first-time investors to open demat accounts. The next decade&#8230;",
+        "title": "India Needs Its Own AI Models To Retain Economic Value, Says Sarvam AI's Co-Founder - TradingView",
+        "organization": "Google News India",
+        "summary": "India Needs Its Own AI Models To Retain Economic Value, Says Sarvam AI's Co-Founder &nbsp;&nbsp; TradingView",
         "category": "Voice AI",
         "ignosisFit": "Telephony / PSTN",
-        "source": "Inc42",
-        "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/"
+        "source": "Google News India",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkkyZC1ZRFBWWTNZclFmVlR0LTc0czBZTmNUeXNjSHl2Q0gxV01RRVN3TFZlSzlzUUJSYmJ0d3E3RmRSTHRzdXNDLWsySDc0WjZrQnotb0hwMjNMUmNISkwyX2N4LUZ4cmp5ZGRMZGJkV1V1aWpWMkQ3R2tNMXNlbjFIbzluUlVMQXRtX3JjR29YWXhNYlpZczY3RmpOUnhNLXBMcnprRmpCcXU3TVpyVFJxWDFHdzh3V2o2bS1NVUVmdGNUQjN4dUNJSkFfaFkwVUlFLWZB?oc=5"
       },
       {
         "id": "vai-in-4",
-        "title": "Can Yatra Take ixigo The Extra Mile?",
-        "organization": "Inc42",
-        "summary": "ixigo has built its business around helping travellers book trains, buses, and flights. It now wants to sell more hotel&#8230;",
+        "title": "Digital India BHASHINI Division Brings Bodo Language into India's Multilingual AI Journey Through Technology Showcase in Assam - Press Information Bureau",
+        "organization": "Google News India",
+        "summary": "Digital India BHASHINI Division Brings Bodo Language into India's Multilingual AI Journey Through Technology Showcase in Assam &nbsp;&nbsp; Press Information Bureau",
         "category": "Voice AI",
         "ignosisFit": "Telephony / PSTN",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/"
+        "source": "Google News India",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IQnpSTm9YajhORHhCTzN0aVNRMmItNUhMUWtZdlZHejRrRzJpSTlxX0NrNFNyd1QzNE5uTVRMZDRTZFNtNDl0M09IcTJFSS1WTVJpal9EekhUZ1o3Y0JlNGJSMTFvcGtyQWszSmVKZnFZenQzZ1cydUJXSQ?oc=5"
       }
     ],
     "global": [
@@ -177,13 +177,13 @@
       },
       {
         "id": "vai-gl-4",
-        "title": "Newo Enables Partners to Deploy Voice AI Agents Directly From Claude and ChatGPT - Akron Beacon Journal",
+        "title": "MOSS-TTS-2.0-Pro-Preview vs ElevenLabs: Which to Pick - OrcaRouter",
         "organization": "Google News Global",
-        "summary": "Newo Enables Partners to Deploy Voice AI Agents Directly From Claude and ChatGPT &nbsp;&nbsp; Akron Beacon Journal",
+        "summary": "MOSS-TTS-2.0-Pro-Preview vs ElevenLabs: Which to Pick &nbsp;&nbsp; OrcaRouter",
         "category": "Voice AI",
         "ignosisFit": "Agent Library",
         "source": "Google News Global",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnUxUUhkSno1dlNsZGtCZ1BzamdVUXZnUW9KWkxBZHpqTlhoaGVoQTM2QUowdHFYWVNtSnlwaS1oZllSeGgtdzdCUE9sWkFOSzc3TXhUZ0tDYlFMRXVyWXd4anVOc3Fnem40YWNfdlBGM191Tk5KMFFsWmMzem1KcW5lT1JtLTRYeHBSZmxpNmNSUEFZMm9EV2xsbG1hTkg5clVMODZ2MGlBNEd4dm81SkYweWo1b1VmMFpkdWFwT3JmZnloSlp2dlp0N2dJSmFKNDlKUA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVUmNJNTJaallxMEt3eGhhNlFVTmptRTMwM2hwUDZkaGtuWm44RnFremVPZ3NadVo4dlJidXVDcjk1eHcwelZ2OXlRNlNkM0JtRjJETGVVS0JCOFlycS1wQkdkRl91LTFOdUV0ZUVVdV90MlpreW5EUA?oc=5"
       }
     ]
   },
@@ -191,7 +191,7 @@
     {
       "id": "nt-1",
       "name": "walidboulanouar/freefall",
-      "tagline": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Language: Python, Stars: 26438)",
+      "tagline": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Language: Python, Stars: 27282)",
       "ecosystem": "GitHub",
       "starsOrVersion": "GitHub Trending",
       "verdict": "Benchmark",
@@ -218,20 +218,6 @@
     },
     {
       "id": "nt-3",
-      "name": "anomalyco/blood",
-      "tagline": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. (Language: Multi, Stars: 2395)",
-      "ecosystem": "GitHub",
-      "starsOrVersion": "GitHub Trending",
-      "verdict": "Benchmark",
-      "ignosisFit": "Agent Builder",
-      "automationUseCase": "Evaluate anomalyco/blood for automating daily developer or research workflows.",
-      "installCommand": "git clone https://github.com/anomalyco/blood.git",
-      "language": "bash",
-      "codeSnippet": "# Clone and inspect anomalyco/blood\ngit clone https://github.com/anomalyco/blood.git\ncd blood\nls -la",
-      "sourceUrl": "https://github.com/anomalyco/blood"
-    },
-    {
-      "id": "nt-4",
       "name": "lymvista/DeskDive",
       "tagline": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (Langu",
       "ecosystem": "GitHub",
@@ -243,6 +229,20 @@
       "language": "bash",
       "codeSnippet": "# Clone and inspect lymvista/DeskDive\ngit clone https://github.com/lymvista/DeskDive.git\ncd DeskDive\nls -la",
       "sourceUrl": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "id": "nt-4",
+      "name": "anomalyco/blood",
+      "tagline": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. (Language: Multi, Stars: 2410)",
+      "ecosystem": "GitHub",
+      "starsOrVersion": "GitHub Trending",
+      "verdict": "Benchmark",
+      "ignosisFit": "Agent Builder",
+      "automationUseCase": "Evaluate anomalyco/blood for automating daily developer or research workflows.",
+      "installCommand": "git clone https://github.com/anomalyco/blood.git",
+      "language": "bash",
+      "codeSnippet": "# Clone and inspect anomalyco/blood\ngit clone https://github.com/anomalyco/blood.git\ncd blood\nls -la",
+      "sourceUrl": "https://github.com/anomalyco/blood"
     }
   ]
 }
