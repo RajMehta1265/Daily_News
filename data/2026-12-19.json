@@ -1,0 +1,207 @@
+{
+  "editionNumber": 3,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T12:13:30.256864+05:30",
+  "weatherLine": "Morning edition #3 assembled directly from live RSS feeds and GitHub Trending (6 tech stories, 4 Voice AI updates, and 4 new tools).",
+  "numbers": [
+    {
+      "value": "6",
+      "label": "tech stories fetched for the morning brief"
+    },
+    {
+      "value": "4",
+      "label": "India Voice AI dispatches tracked"
+    },
+    {
+      "value": "0",
+      "label": "Global Voice AI & audio updates"
+    },
+    {
+      "value": "4",
+      "label": "new tools & repos from GitHub / Show HN"
+    }
+  ],
+  "techNews": [
+    {
+      "id": "tn-1",
+      "title": "Expanding our safeguards on AI research",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 373, comments: 346",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Collections Ops",
+      "impact": "ops",
+      "source": "Hacker News",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "isLead": true
+    },
+    {
+      "id": "tn-2",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 1029, comments: 298",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Agent Builder",
+      "impact": "money",
+      "source": "Hacker News",
+      "url": "https://project-elyx.github.io/ATor/",
+      "isLead": false
+    },
+    {
+      "id": "tn-3",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 156, comments: 86",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Collections Ops",
+      "impact": "ops",
+      "source": "Hacker News",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "isLead": false
+    },
+    {
+      "id": "tn-4",
+      "title": "Muse Glimmer 1.5",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 455, comments: 142",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Agent Builder",
+      "impact": "money",
+      "source": "Hacker News",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "isLead": false
+    },
+    {
+      "id": "tn-5",
+      "title": "Ask HN: How can one help improve open models?",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 146, comments: 41",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Collections Ops",
+      "impact": "ops",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "isLead": false
+    },
+    {
+      "id": "tn-6",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "deck": "Reported by Hacker News.",
+      "summary": "HN score: 16, comments: 2",
+      "takeaway": "Read the full dispatch from Hacker News for implementation details.",
+      "category": "Tech",
+      "ignosisFit": "Agent Builder",
+      "impact": "money",
+      "source": "Hacker News",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "isLead": false
+    }
+  ],
+  "voiceAI": {
+    "india": [
+      {
+        "id": "vai-in-1",
+        "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+        "organization": "Inc42",
+        "summary": "The world&#8217;s third largest startup ecosystem was brimming with activity in the third week of December. The week saw four&#8230;",
+        "category": "Voice AI",
+        "ignosisFit": "Telephony / PSTN",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+      },
+      {
+        "id": "vai-in-2",
+        "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+        "organization": "Inc42",
+        "summary": "Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight&#8230;",
+        "category": "Voice AI",
+        "ignosisFit": "Telephony / PSTN",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/"
+      },
+      {
+        "id": "vai-in-3",
+        "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+        "organization": "Inc42",
+        "summary": "Union IT and Electronics Minister Ashwini Vaishnaw has reportedly said the central government plans to approach Meta to discuss its&#8230;",
+        "category": "Voice AI",
+        "ignosisFit": "Telephony / PSTN",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
+      },
+      {
+        "id": "vai-in-4",
+        "title": "How Will Indian Fintechs Make Money In 2027?",
+        "organization": "Inc42",
+        "summary": "For much of the past decade, India&#8217;s fintech industry was preoccupied with scale. The race was to acquire more customers,&#8230;",
+        "category": "Voice AI",
+        "ignosisFit": "Telephony / PSTN",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/"
+      }
+    ],
+    "global": []
+  },
+  "newTechAndCode": [
+    {
+      "id": "nt-1",
+      "name": "walidboulanouar/freefall",
+      "tagline": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Language: Python, Stars: 31423)",
+      "ecosystem": "GitHub",
+      "starsOrVersion": "GitHub Trending",
+      "verdict": "Benchmark",
+      "ignosisFit": "Agent Builder",
+      "automationUseCase": "Evaluate walidboulanouar/freefall for automating daily developer or research workflows.",
+      "installCommand": "git clone https://github.com/walidboulanouar/freefall.git",
+      "language": "bash",
+      "codeSnippet": "# Clone and inspect walidboulanouar/freefall\ngit clone https://github.com/walidboulanouar/freefall.git\ncd freefall\nls -la",
+      "sourceUrl": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "id": "nt-2",
+      "name": "anthropics/rattle",
+      "tagline": " (Language: Rust, Stars: 12308)",
+      "ecosystem": "GitHub",
+      "starsOrVersion": "GitHub Trending",
+      "verdict": "Benchmark",
+      "ignosisFit": "Agent Builder",
+      "automationUseCase": "Evaluate anthropics/rattle for automating daily developer or research workflows.",
+      "installCommand": "git clone https://github.com/anthropics/rattle.git",
+      "language": "bash",
+      "codeSnippet": "# Clone and inspect anthropics/rattle\ngit clone https://github.com/anthropics/rattle.git\ncd rattle\nls -la",
+      "sourceUrl": "https://github.com/anthropics/rattle"
+    },
+    {
+      "id": "nt-3",
+      "name": "saadkamal/opensky",
+      "tagline": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offli",
+      "ecosystem": "GitHub",
+      "starsOrVersion": "GitHub Trending",
+      "verdict": "Benchmark",
+      "ignosisFit": "Agent Builder",
+      "automationUseCase": "Evaluate saadkamal/opensky for automating daily developer or research workflows.",
+      "installCommand": "git clone https://github.com/saadkamal/opensky.git",
+      "language": "bash",
+      "codeSnippet": "# Clone and inspect saadkamal/opensky\ngit clone https://github.com/saadkamal/opensky.git\ncd opensky\nls -la",
+      "sourceUrl": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "id": "nt-4",
+      "name": "lymvista/DeskDive",
+      "tagline": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (Langu",
+      "ecosystem": "GitHub",
+      "starsOrVersion": "GitHub Trending",
+      "verdict": "Benchmark",
+      "ignosisFit": "Agent Builder",
+      "automationUseCase": "Evaluate lymvista/DeskDive for automating daily developer or research workflows.",
+      "installCommand": "git clone https://github.com/lymvista/DeskDive.git",
+      "language": "bash",
+      "codeSnippet": "# Clone and inspect lymvista/DeskDive\ngit clone https://github.com/lymvista/DeskDive.git\ncd DeskDive\nls -la",
+      "sourceUrl": "https://github.com/lymvista/DeskDive"
+    }
+  ]
+}
